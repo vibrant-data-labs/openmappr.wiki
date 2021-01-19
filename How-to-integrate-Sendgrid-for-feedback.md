@@ -1,4 +1,4 @@
-![feedback](https://github.com/vibrant-data-labs/openmappr/raw/master/docs/images/feedback.png)
+![feedback](https://github.com/vibrant-data-labs/openmappr/raw/main/docs/images/feedback.png)
 
 There is a small feedback widget in the lower right corner of OpenMappr.  To start receiving emails from this widget, you must perform the following steps.
 
