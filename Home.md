@@ -1,6 +1,5 @@
 ## Welcome to the OpenMappr wiki!
 * [README.md](https://github.com/vibrant-data-labs/openmappr/blob/master/README.md)
-* [Install Scripts](https://github.com/vibrant-data-labs/openmappr/wiki/Install-Scripts)
 ### Development Guides
 * [Prerequisites Install Guide for macOS](https://github.com/vibrant-data-labs/openmappr/wiki/Prerequisites-Install-Guide-for-macOS)
 * [Prerequisites Install Guide for Ubuntu](https://github.com/vibrant-data-labs/openmappr/wiki/Prerequisites-Install-Guide-for-Ubuntu)
